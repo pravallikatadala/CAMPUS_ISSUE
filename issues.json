@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "category": "Tech",
+    "location": "Block A - Room 204",
+    "description": "Projector HDMI port loose during lectures",
+    "severity": "High",
+    "status": "Resolved"
+  },
+  {
+    "id": 2,
+    "category": "Crowding",
+    "location": "Main Cafeteria",
+    "description": "Long queues and limited seating between 1:00 PM - 2:00 PM",
+    "severity": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": 3,
+    "category": "Facilities",
+    "location": "Library 2nd Floor",
+    "description": "Two power sockets near study tables not working",
+    "severity": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": 4,
+    "category": "Tech",
+    "location": "Hostels and classrooms",
+    "description": "wifi  and network connectivity problem",
+    "severity": "High",
+    "status": "Open"
+  }
+]
